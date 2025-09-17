@@ -1,0 +1,4 @@
+*.zip
+*.dsn
+*.lck
+fp-info-cache/*
