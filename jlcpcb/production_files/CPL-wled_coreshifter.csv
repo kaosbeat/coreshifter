@@ -1,0 +1,19 @@
+Designator,Val,Package,Mid X,Mid Y,Rotation,Layer
+C1,100NF,C_Disc_D3.8mm_W2.6mm_P2.50mm,95.377,-122.555,-90.0,top
+C2,470uF,CP_Radial_D5.0mm_P2.50mm,88.064888,-124.535,0.0,top
+C3,470uF,CP_Radial_D5.0mm_P2.50mm,88.147888,-162.433,0.0,top
+F1,Fuse,Fuseholder_Clip-5x20mm_Littelfuse_520_Inline_P20.50x5.80mm_D1.30mm_Horizontal,64.192,-106.568,90.0,top
+F2,Fuse,Fuseholder_Clip-5x20mm_Littelfuse_520_Inline_P20.50x5.80mm_D1.30mm_Horizontal,124.89,-103.53,90.0,top
+F3,Fuse,Fuseholder_Clip-5x20mm_Littelfuse_520_Inline_P20.50x5.80mm_D1.30mm_Horizontal,110.9,-103.498,90.0,top
+F4,Fuse,Fuseholder_Clip-5x20mm_Littelfuse_520_Inline_P20.50x5.80mm_D1.30mm_Horizontal,96.97,-103.495,90.0,top
+F5,Fuse,Fuseholder_Clip-5x20mm_Littelfuse_520_Inline_P20.50x5.80mm_D1.30mm_Horizontal,82.97,-103.475,90.0,top
+J1,LED1,PinHeader_1x03_P2.54mm_Vertical,122.414,-88.787,-90.0,top
+J2,LED2,PinHeader_1x03_P2.54mm_Vertical,108.4672,-88.777,-90.0,top
+J3,LED3,PinHeader_1x03_P2.54mm_Vertical,94.484,-88.767,-90.0,top
+J4,LED4,PinHeader_1x03_P2.54mm_Vertical,80.518,-88.773,-90.0,top
+R1,R,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,119.826,-103.575,90.0,top
+R2,R,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,105.84,-103.545,90.0,top
+R3,R,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,91.87,-103.535,90.0,top
+R4,R,R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,77.9,-103.525,90.0,top
+U1,ESP32-DEVKIT-V1,MODULE_ESP32_DEVKIT_V1,102.383,-143.408,90.0,top
+U2,74AHCT125,DIP-14_W7.62mm_LongPads,106.553,-122.555,90.0,top

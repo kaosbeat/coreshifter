@@ -1,4 +1,5 @@
 *.zip
 *.dsn
 *.lck
-fp-info-cache/*
+fp-info-cache
+*.pyc

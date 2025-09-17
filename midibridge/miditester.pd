@@ -1,0 +1,11 @@
+#N canvas 2167 98 450 300 12;
+#X msg 90 118 2;
+#X msg 49 120 1;
+#X floatatom 84 209 5 0 0 0 - - - 0;
+#X msg 128 127 127;
+#X obj 84 184 noteout 1;
+#X obj 137 78 loadbang;
+#X connect 0 0 4 0;
+#X connect 1 0 4 0;
+#X connect 3 0 4 1;
+#X connect 5 0 3 0;
